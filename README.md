@@ -1,2 +1,2 @@
 # Zombie
-Old python code zombie game using turtle
+Pixel Zombie game using turtle
