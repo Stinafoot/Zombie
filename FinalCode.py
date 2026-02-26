@@ -111,7 +111,7 @@ def follow_runner():
     
 
 
-#leaderboard intergrate stuff
+#leaderboard intergrate 
 #PLTW website on leaderboard
 #https://pltw.read.inkling.com/a/b/5310c007377c46e28d745961310f0c2e/p/1163339b3f2247ee9987e28b7585b62b
 
@@ -192,6 +192,7 @@ wn.onkeypress(move_up, "Up")
 wn.onkeypress(move_down, "Down")
 wn.onkeypress(move_left, "Left")
 wn.onkeypress(move_right, "Right")
+
 
 
 wn.mainloop()
